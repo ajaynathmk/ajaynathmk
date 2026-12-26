@@ -14,7 +14,7 @@ Pharm.D. with about 1.5 years in pharmacovigilance (ICSR processing, Argus Safet
 
 ## Looking for
 
-Bioinformatics internships and Werkstudent roles in Germany.
+Werkstudent roles and internships in Germany in bioinformatics, computational drug discovery, PK/PD modelling and drug safety.
 
 ## Tools
 
